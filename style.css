@@ -1,0 +1,7 @@
+/* Fixed: add selector and proper block braces */
+:root {
+	--primary-color: hsl(228, 94%, 40%);
+}
+body{ background-color:purple;
+    color:green;
+}
